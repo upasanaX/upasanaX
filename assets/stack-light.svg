@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 332" width="860" height="332" role="img" aria-label="Upasana Roy Tech Stack Bento Grid">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .card { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 1.2; }
+      .pill { fill: #F8FAFC; stroke: #E2E8F0; stroke-width: 1; }
+      .pill-txt { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; font-weight: 600; fill: #1E293B; }
+      .title { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; font-weight: 700; letter-spacing: 0.7px; }
+    </style>
+  </defs>
+
+  <!-- Q1: Applied AI & Vision -->
+  <rect x="2" y="2" width="420" height="158" rx="12" class="card" />
+  <circle cx="24" cy="27" r="4.5" fill="#4F46E5" />
+  <text x="36" y="31" class="title" fill="#4338CA">01 // APPLIED AI &amp; COMPUTER VISION</text>
+
+  <rect x="20" y="48" width="72" height="26" rx="6" class="pill" /><text x="56" y="65" text-anchor="middle" class="pill-txt">PyTorch</text>
+  <rect x="100" y="48" width="72" height="26" rx="6" class="pill" /><text x="136" y="65" text-anchor="middle" class="pill-txt">YOLOv8s</text>
+  <rect x="180" y="48" width="68" height="26" rx="6" class="pill" /><text x="214" y="65" text-anchor="middle" class="pill-txt">OpenCV</text>
+  <rect x="256" y="48" width="118" height="26" rx="6" class="pill" /><text x="315" y="65" text-anchor="middle" class="pill-txt">Kalman &amp; SORT</text>
+
+  <rect x="20" y="82" width="106" height="26" rx="6" class="pill" /><text x="73" y="99" text-anchor="middle" class="pill-txt">Scikit-Learn</text>
+  <rect x="134" y="82" width="54" height="26" rx="6" class="pill" /><text x="161" y="99" text-anchor="middle" class="pill-txt">NLTK</text>
+  <rect x="196" y="82" width="84" height="26" rx="6" class="pill" /><text x="238" y="99" text-anchor="middle" class="pill-txt">Gemini AI</text>
+  <rect x="288" y="82" width="74" height="26" rx="6" class="pill" /><text x="325" y="99" text-anchor="middle" class="pill-txt">Groq AI</text>
+
+  <rect x="20" y="116" width="120" height="26" rx="6" class="pill" /><text x="80" y="133" text-anchor="middle" class="pill-txt">Web Speech API</text>
+  <rect x="148" y="116" width="76" height="26" rx="6" class="pill" /><text x="186" y="133" text-anchor="middle" class="pill-txt">XGBoost</text>
+
+  <!-- Q2: Frontend Engineering -->
+  <rect x="438" y="2" width="420" height="158" rx="12" class="card" />
+  <circle cx="460" cy="27" r="4.5" fill="#0891B2" />
+  <text x="472" y="31" class="title" fill="#0E7490">02 // FRONTEND ENGINEERING</text>
+
+  <rect x="456" y="48" width="80" height="26" rx="6" class="pill" /><text x="496" y="65" text-anchor="middle" class="pill-txt">React 19</text>
+  <rect x="544" y="48" width="92" height="26" rx="6" class="pill" /><text x="590" y="65" text-anchor="middle" class="pill-txt">Next.js 16</text>
+  <rect x="644" y="48" width="92" height="26" rx="6" class="pill" /><text x="690" y="65" text-anchor="middle" class="pill-txt">TypeScript</text>
+  <rect x="744" y="48" width="52" height="26" rx="6" class="pill" /><text x="770" y="65" text-anchor="middle" class="pill-txt">Vite</text>
+
+  <rect x="456" y="82" width="128" height="26" rx="6" class="pill" /><text x="520" y="99" text-anchor="middle" class="pill-txt">Tailwind CSS v4</text>
+  <rect x="592" y="82" width="92" height="26" rx="6" class="pill" /><text x="638" y="99" text-anchor="middle" class="pill-txt">JavaScript</text>
+  <rect x="692" y="82" width="80" height="26" rx="6" class="pill" /><text x="732" y="99" text-anchor="middle" class="pill-txt">Radix UI</text>
+
+  <rect x="456" y="116" width="80" height="26" rx="6" class="pill" /><text x="496" y="133" text-anchor="middle" class="pill-txt">Recharts</text>
+  <rect x="544" y="116" width="108" height="26" rx="6" class="pill" /><text x="598" y="133" text-anchor="middle" class="pill-txt">HTML5 / CSS3</text>
+  <rect x="660" y="116" width="68" height="26" rx="6" class="pill" /><text x="694" y="133" text-anchor="middle" class="pill-txt">Lucide</text>
+
+  <!-- Q3: Backend & Real-Time Systems -->
+  <rect x="2" y="172" width="420" height="158" rx="12" class="card" />
+  <circle cx="24" cy="197" r="4.5" fill="#059669" />
+  <text x="36" y="201" class="title" fill="#047857">03 // BACKEND &amp; REAL-TIME SYSTEMS</text>
+
+  <rect x="20" y="218" width="68" height="26" rx="6" class="pill" /><text x="54" y="235" text-anchor="middle" class="pill-txt">Python</text>
+  <rect x="96" y="218" width="74" height="26" rx="6" class="pill" /><text x="133" y="235" text-anchor="middle" class="pill-txt">FastAPI</text>
+  <rect x="178" y="218" width="60" height="26" rx="6" class="pill" /><text x="208" y="235" text-anchor="middle" class="pill-txt">Flask</text>
+  <rect x="246" y="218" width="74" height="26" rx="6" class="pill" /><text x="283" y="235" text-anchor="middle" class="pill-txt">Node.js</text>
+  <rect x="328" y="218" width="48" height="26" rx="6" class="pill" /><text x="352" y="235" text-anchor="middle" class="pill-txt">C++</text>
+
+  <rect x="20" y="252" width="92" height="26" rx="6" class="pill" /><text x="66" y="269" text-anchor="middle" class="pill-txt">Express.js</text>
+  <rect x="120" y="252" width="94" height="26" rx="6" class="pill" /><text x="167" y="269" text-anchor="middle" class="pill-txt">WebSockets</text>
+  <rect x="222" y="252" width="84" height="26" rx="6" class="pill" /><text x="264" y="269" text-anchor="middle" class="pill-txt">REST APIs</text>
+  <rect x="314" y="252" width="78" height="26" rx="6" class="pill" /><text x="353" y="269" text-anchor="middle" class="pill-txt">JWT Auth</text>
+
+  <rect x="20" y="286" width="56" height="26" rx="6" class="pill" /><text x="48" y="303" text-anchor="middle" class="pill-txt">Bash</text>
+
+  <!-- Q4: Data, ORM & Tooling -->
+  <rect x="438" y="172" width="420" height="158" rx="12" class="card" />
+  <circle cx="460" cy="197" r="4.5" fill="#7C3AED" />
+  <text x="472" y="201" class="title" fill="#6D28D9">04 // DATA &amp; TOOLING</text>
+
+  <rect x="456" y="218" width="92" height="26" rx="6" class="pill" /><text x="502" y="235" text-anchor="middle" class="pill-txt">PostgreSQL</text>
+  <rect x="556" y="218" width="68" height="26" rx="6" class="pill" /><text x="590" y="235" text-anchor="middle" class="pill-txt">SQLite</text>
+  <rect x="632" y="218" width="92" height="26" rx="6" class="pill" /><text x="678" y="235" text-anchor="middle" class="pill-txt">Prisma ORM</text>
+  <rect x="732" y="218" width="48" height="26" rx="6" class="pill" /><text x="756" y="235" text-anchor="middle" class="pill-txt">SQL</text>
+
+  <rect x="456" y="252" width="94" height="26" rx="6" class="pill" /><text x="503" y="269" text-anchor="middle" class="pill-txt">SQLAlchemy</text>
+  <rect x="558" y="252" width="108" height="26" rx="6" class="pill" /><text x="612" y="269" text-anchor="middle" class="pill-txt">Git &amp; GitHub</text>
+  <rect x="674" y="252" width="74" height="26" rx="6" class="pill" /><text x="711" y="269" text-anchor="middle" class="pill-txt">Netlify</text>
+
+  <rect x="456" y="286" width="74" height="26" rx="6" class="pill" /><text x="493" y="303" text-anchor="middle" class="pill-txt">VS Code</text>
+  <rect x="538" y="286" width="74" height="26" rx="6" class="pill" /><text x="575" y="303" text-anchor="middle" class="pill-txt">Postman</text>
+  <rect x="620" y="286" width="68" height="26" rx="6" class="pill" /><text x="654" y="303" text-anchor="middle" class="pill-txt">Oxlint</text>
+</svg>
